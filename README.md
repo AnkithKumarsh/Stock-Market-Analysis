@@ -4,19 +4,6 @@ A data analytics project that fetches real-time stock market data using the `yfi
 
 ---
 
-## 🗂️ Project Structure
-
-```
-Real_time analysis/
-├── Stock_Market_Analytics.ipynb     # Jupyter Notebook with full analysis
-├── processed_stock_data.csv         # Cleaned & processed stock data
-├── Stock Market Analytics Dashboard.pbix  # Power BI dashboard file
-├── Dashboard.png                    # Preview of the Power BI dashboard
-└── README.md                        # Project documentation
-```
-
----
-
 ## 📌 Project Overview
 
 This project demonstrates how to:
